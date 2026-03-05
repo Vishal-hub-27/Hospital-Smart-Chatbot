@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>🏥 Smart Hospital Assistant</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="home">
+  <header class="header">
+    <div class="brand">🏥 <span id="t_title">Smart Hospital Assistant</span></div>
+    <div class="lang-select">
+      <label for="languageSelect" id="t_langlabel">Language</label>
+      <select id="languageSelect" onchange="changeLanguage(this.value)">
+        <option value="mr">मराठी</option>
+        <option value="en" selected>English</option>
+      </select>
+    </div>
+  </header>
+
+  <main class="home-hero">
+    <h1 id="t_headline">Welcome!</h1>
+    <p id="t_tagline">Choose what you need below.</p>
+
+    <div class="grid">
+      <a class="card" href="pages/case.html">
+        <div class="emoji">📝</div>
+        <div class="card-title" id="t_case">How to Apply for Case Paper</div>
+        <div class="card-sub" id="t_case_sub">Step-by-step guidance</div>
+      </a>
+
+      <a class="card" href="pages/emergency.html">
+        <div class="emoji">🚨</div>
+        <div class="card-title" id="t_emergency">Emergency Help</div>
+        <div class="card-sub" id="t_emergency_sub">Quick contact & directions</div>
+      </a>
+
+      <a class="card" href="pages/ward.html">
+        <div class="emoji">🏥</div>
+        <div class="card-title" id="t_ward">Find a Specific Ward</div>
+        <div class="card-sub" id="t_ward_sub">Directions & floors</div>
+      </a>
+
+      <a class="card" href="pages/doctor.html">
+        <div class="emoji">👨‍⚕️</div>
+        <div class="card-title" id="t_doctor">Doctor Availability & Timing</div>
+        <div class="card-sub" id="t_doctor_sub">OPD hours & duty list</div>
+      </a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <small id="t_footer">Scan the hospital QR to open this assistant on your phone.</small>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script>initPage()</script>
+</body>
+</html>

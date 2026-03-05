@@ -1,0 +1,117 @@
+{
+  "defaultResponses": {
+    "en": "Sorry, I didn’t understand. Please try another question.",
+    "mr": "माफ करा, मला समजले नाही. कृपया दुसरा प्रश्न विचारा."
+  },
+  "intents": [
+    {
+      "displayName": "CasePaper_Info",
+      "trainingPhrases": [
+        { "text": "How to apply for case paper?" },
+        { "text": "Where to get patient case paper?" },
+        { "text": "Do I need documents for case paper?" },
+        { "text": "Case paper fees?" },
+        { "text": "How much time to get case paper?" },
+        { "text": "मला केस पेपर कुठे मिळेल?" },
+        { "text": "केस पेपर कसा मिळवायचा?" },
+        { "text": "केस पेपरसाठी कोणते कागद लागतात?" },
+        { "text": "केस पेपर फी किती?" }
+      ],
+      "responses": {
+        "en": "📝 Go to the Registration Counter near the entrance. Carry any ID (Aadhaar/PAN). Fee is ₹10 and it takes ~5 minutes.",
+        "mr": "📝 प्रवेशद्वाराजवळील नोंदणी काउंटरवर जा. ओळखपत्र (आधार/पॅन) बाळगा. फी ₹10 असून सुमारे ५ मिनिटे लागतात."
+      }
+    },
+    {
+      "displayName": "Emergency_Ward_Location",
+      "trainingPhrases": [
+        { "text": "Where is the emergency ward?" },
+        { "text": "Emergency ward kidhar hai?" },
+        { "text": "माझा पेशंट emergency आहे, कुठे जाऊ?" }
+      ],
+      "responses": {
+        "en": "🚨 Emergency Ward: Ground Floor, left of main entrance.",
+        "mr": "🚨 आपत्कालीन वार्ड: भुईमजला, मुख्य प्रवेशद्वाराच्या डाव्या बाजूला."
+      }
+    },
+    {
+      "displayName": "Emergency_Ambulance",
+      "trainingPhrases": [
+        { "text": "Ambulance number please" },
+        { "text": "Call ambulance" },
+        { "text": "ॲम्ब्युलन्स नंबर द्या" }
+      ],
+      "responses": {
+        "en": "🚑 For ambulance call 108 immediately.",
+        "mr": "🚑 ॲम्ब्युलन्ससाठी त्वरित 108 वर कॉल करा."
+      }
+    },
+    {
+      "displayName": "Doctor_Sharm_Availability",
+      "trainingPhrases": [
+        { "text": "Is Dr. Sharma available today?" },
+        { "text": "डॉ. शर्मा आज उपलब्ध आहेत का?" }
+      ],
+      "responses": {
+        "en": "✅ Dr. Sharma is available today from 10AM to 2PM.",
+        "mr": "✅ डॉ. शर्मा आज सकाळी १० ते दुपारी २ उपलब्ध आहेत."
+      }
+    },
+    {
+      "displayName": "Doctor_Orthopedic_Timing",
+      "trainingPhrases": [
+        { "text": "Orthopedic doctor timing?" },
+        { "text": "ऑर्थोपेडिक डॉक्टर वेळ?" },
+        {"text" : "ortho"}
+      ],
+      "responses": {
+        "en": "🦴 Orthopedic OPD timing: 10AM–2PM (Morning), 4PM–6PM (Evening).",
+        "mr": "🦴 ऑर्थोपेडिक OPD वेळ: सकाळी १०–२, संध्याकाळी ४–६."
+      }
+    },
+    {
+      "displayName": "Doctor_Pediatric_Availability",
+      "trainingPhrases": [
+        { "text": "Pediatrician available now?" },
+        { "text": "पेडियाट्रिशन आत्ता उपलब्ध?" }
+      ],
+      "responses": {
+        "en": "👶 Pediatrician is available 11AM–1PM daily, except Sunday.",
+        "mr": "👶 पेडियाट्रिशन रोज ११–१ उपलब्ध, रविवार वगळता."
+      }
+    },
+    {
+      "displayName": "Ward_ICU_Location",
+      "trainingPhrases": [
+        { "text": "Where is ICU?" },
+        { "text": "ICU कुठे आहे?" }
+      ],
+      "responses": {
+        "en": "🛏️ ICU is on 1st floor near X-Ray room.",
+        "mr": "🛏️ ICU पहिल्या मजल्यावर X-Ray रूम जवळ आहे."
+      }
+    },
+    {
+      "displayName": "Ward_Orthopedic_Location",
+      "trainingPhrases": [
+        { "text": "Where is orthopedic ward?" },
+        { "text": "ऑर्थोपेडिक वार्ड कुठे आहे?" }
+      ],
+      "responses": {
+        "en": "🦴 Orthopedic ward is on 2nd floor, Room No. 205.",
+        "mr": "🦴 ऑर्थोपेडिक वार्ड दुसऱ्या मजल्यावर, रूम नं. २०५."
+      }
+    },
+    {
+      "displayName": "Ward_Maternity_Location",
+      "trainingPhrases": [
+        { "text": "Where is maternity ward?" },
+        { "text": "मॅटर्निटी वार्ड कुठे आहे?" }
+      ],
+      "responses": {
+        "en": "🤰 Maternity ward is on 3rd floor, near lift.",
+        "mr": "🤰 मॅटर्निटी वार्ड तिसऱ्या मजल्यावर, लिफ्ट जवळ आहे."
+      }
+    }
+  ]
+}
